@@ -3,6 +3,11 @@
 **CareerAI** is an AI-powered career assistance application designed to help users improve their technical knowledge, prepare for interviews, and build stronger resumes. It uses **Large Language Models (LLMs)** through Ollama to provide interactive, context-aware responses across different career-related tasks.
 
 Built with Python and Streamlit, CareerAI brings multiple career preparation tools together in a single, user-friendly interface.
+## 📸 Application Screenshots
+
+### Main Dashboard
+<!-- Add your dashboard screenshot here -->
+![CareerAI Dashboard](screenshots/dashboard.png)
 
 ## ✨ Features
 
@@ -56,12 +61,6 @@ The LLM processes user queries and generates relevant responses based on the sel
 | CSS | Interface styling |
 | JSON | Local conversation history storage |
 | Git & GitHub | Version control and source code management |
-
-## 📸 Application Screenshots
-
-### Main Dashboard
-<!-- Add your dashboard screenshot here -->
-![CareerAI Dashboard](screenshots/dashboard.png)
 
 ## ⚙️ Installation and Setup
 
