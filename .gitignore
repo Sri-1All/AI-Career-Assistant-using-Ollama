@@ -1,0 +1,19 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets and environment files
+.env
+.streamlit/secrets.toml
+
+# Local conversation history
+data/chat_history.json
+
+# Editor/system files
+.vscode/
+.DS_Store
